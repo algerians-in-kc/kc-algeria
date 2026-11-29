@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { page } from '$app/state';
 	import PageHeader from '$lib/components/PageHeader.svelte';
 </script>
 
@@ -43,7 +44,7 @@
 		</div>
 		<div class="bg-green-50 rounded-xl p-4 flex items-start gap-3">
 			<i class="fa-solid fa-circle-info text-green-600 mt-0.5 shrink-0"></i>
-			<p class="text-sm text-green-800">To get WhatsApp group links, <a href="/contact" class="font-semibold hover:underline">send us a message</a> with your city and we'll add you within 24 hours.</p>
+			<p class="text-sm text-green-800">To get WhatsApp group links, <a href="/{page.params.lang}/contact" class="font-semibold hover:underline">send us a message</a> with your city and we'll add you within 24 hours.</p>
 		</div>
 	</div>
 
@@ -61,7 +62,7 @@
 				<div class="text-2xl mb-2">✈️</div>
 				<h3 class="font-bold text-gray-900 mb-1">I just arrived — I need help</h3>
 				<p class="text-sm text-gray-500 mb-4 leading-relaxed">Connect with a volunteer who has been through the same journey and can guide you through the first weeks.</p>
-				<a href="/newcomer" class="inline-block text-sm font-bold text-green-700 bg-white border border-green-200 px-4 py-2 rounded-lg hover:bg-green-50 transition-colors">
+				<a href="/{page.params.lang}/newcomer" class="inline-block text-sm font-bold text-green-700 bg-white border border-green-200 px-4 py-2 rounded-lg hover:bg-green-50 transition-colors">
 					Request Help <i class="fa-solid fa-arrow-right ml-1 text-xs"></i>
 				</a>
 			</div>
@@ -69,7 +70,7 @@
 				<div class="text-2xl mb-2">🤝</div>
 				<h3 class="font-bold text-gray-900 mb-1">I want to volunteer</h3>
 				<p class="text-sm text-gray-500 mb-4 leading-relaxed">Give back to the community. Your experience in KC is valuable to someone just arriving today.</p>
-				<a href="/volunteer" class="inline-block text-sm font-bold text-amber-700 bg-white border border-amber-200 px-4 py-2 rounded-lg hover:bg-amber-50 transition-colors">
+				<a href="/{page.params.lang}/volunteer" class="inline-block text-sm font-bold text-amber-700 bg-white border border-amber-200 px-4 py-2 rounded-lg hover:bg-amber-50 transition-colors">
 					Sign Up <i class="fa-solid fa-arrow-right ml-1 text-xs"></i>
 				</a>
 			</div>
@@ -117,7 +118,7 @@
 				<span class="text-xs bg-blue-50 text-blue-700 px-3 py-1 rounded-full border border-blue-100">{tag}</span>
 			{/each}
 		</div>
-		<a href="/contact?subject=directory" class="inline-block bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-xl font-bold transition-colors">
+		<a href="/{page.params.lang}/contact?subject=directory" class="inline-block bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-xl font-bold transition-colors">
 			<i class="fa-solid fa-plus mr-2"></i>Request a Free Listing
 		</a>
 	</div>

@@ -78,9 +78,9 @@
 			<div class="border-t border-gray-100 pt-5">
 				<h3 class="text-sm font-semibold text-gray-700 mb-3">Quick links</h3>
 				<ul class="space-y-2.5 text-sm">
-					<li><a href="/volunteer" class="flex items-center gap-2 text-green-600 hover:underline"><i class="fa-solid fa-handshake text-xs"></i> Volunteer sign-up</a></li>
-					<li><a href="/community#list" class="flex items-center gap-2 text-green-600 hover:underline"><i class="fa-solid fa-store text-xs"></i> List your business</a></li>
-					<li><a href="/settle" class="flex items-center gap-2 text-green-600 hover:underline"><i class="fa-solid fa-house text-xs"></i> Newcomer guide</a></li>
+					<li><a href="/{page.params.lang}/volunteer" class="flex items-center gap-2 text-green-600 hover:underline"><i class="fa-solid fa-handshake text-xs"></i> Volunteer sign-up</a></li>
+					<li><a href="/{page.params.lang}/community#list" class="flex items-center gap-2 text-green-600 hover:underline"><i class="fa-solid fa-store text-xs"></i> List your business</a></li>
+					<li><a href="/{page.params.lang}/settle" class="flex items-center gap-2 text-green-600 hover:underline"><i class="fa-solid fa-house text-xs"></i> Newcomer guide</a></li>
 				</ul>
 			</div>
 
@@ -152,7 +152,7 @@
 						{/if}
 					</button>
 
-					<p class="text-xs text-gray-400 text-center">We never share your email. <a href="/privacy" target="_blank" rel="noopener" class="hover:text-gray-600 underline">Privacy policy<i class="fa-solid fa-arrow-up-right-from-square text-[0.6rem] ms-1" aria-hidden="true"></i><span class="sr-only"> (opens in a new tab)</span></a></p>
+					<p class="text-xs text-gray-400 text-center">We never share your email. <a href="/{page.params.lang}/privacy" target="_blank" rel="noopener" class="hover:text-gray-600 underline">Privacy policy<i class="fa-solid fa-arrow-up-right-from-square text-[0.6rem] ms-1" aria-hidden="true"></i><span class="sr-only"> (opens in a new tab)</span></a></p>
 				</form>
 			{/if}
 		</div>

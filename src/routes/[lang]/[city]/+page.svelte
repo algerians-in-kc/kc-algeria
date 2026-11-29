@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { page } from '$app/state';
 	import type { PageData } from './$types';
 
 	let { data }: { data: PageData } = $props();
@@ -24,7 +25,7 @@
 <!-- Hero -->
 <section class="bg-gradient-to-br from-green-700 via-green-800 to-green-900 text-white py-12 px-4">
 	<div class="max-w-4xl mx-auto">
-		<a href="/" class="inline-flex items-center gap-1.5 text-green-300 hover:text-white text-sm mb-6 transition-colors">
+		<a href="/{page.params.lang}" class="inline-flex items-center gap-1.5 text-green-300 hover:text-white text-sm mb-6 transition-colors">
 			<i class="fa-solid fa-arrow-left text-xs"></i> All cities
 		</a>
 		<div class="flex items-start gap-4">
@@ -119,7 +120,7 @@
 		</div>
 		<p class="text-xs text-gray-400 mt-4">
 			<i class="fa-solid fa-circle-info mr-1"></i>
-			See our full <a href="/worship" class="text-green-600 hover:underline">Places of Worship guide</a> for more details, addresses, and prayer times.
+			See our full <a href="/{page.params.lang}/worship" class="text-green-600 hover:underline">Places of Worship guide</a> for more details, addresses, and prayer times.
 		</p>
 	</div>
 
@@ -179,7 +180,7 @@
 				While there isn't a dedicated {city.name} WhatsApp group yet, the main KC Algerian group is very active and covers the whole metro — including {city.name}.
 			{/if}
 		</p>
-		<a href="/community" class="inline-block bg-green-700 hover:bg-green-800 text-white px-7 py-3 rounded-xl font-bold transition-colors shadow-md">
+		<a href="/{page.params.lang}/community" class="inline-block bg-green-700 hover:bg-green-800 text-white px-7 py-3 rounded-xl font-bold transition-colors shadow-md">
 			<i class="fa-brands fa-whatsapp mr-2"></i>Join WhatsApp Groups
 		</a>
 	</div>
@@ -199,7 +200,7 @@
 				{ slug: 'lees-summit', name: "Lee's Summit" },
 				{ slug: 'independence', name: 'Independence' },
 			].filter(c => c.slug !== slug) as c}
-				<a href="/{c.slug}" class="text-sm bg-white border border-gray-200 hover:border-green-300 hover:text-green-700 text-gray-600 px-3 py-1.5 rounded-lg transition-colors">
+				<a href="/{page.params.lang}/{c.slug}" class="text-sm bg-white border border-gray-200 hover:border-green-300 hover:text-green-700 text-gray-600 px-3 py-1.5 rounded-lg transition-colors">
 					{c.name}
 				</a>
 			{/each}

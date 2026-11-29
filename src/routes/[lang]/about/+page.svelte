@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { page } from '$app/state';
 	import PageHeader from '$lib/components/PageHeader.svelte';
 </script>
 
@@ -71,7 +72,7 @@
 		<div class="text-3xl mb-3">🇩🇿</div>
 		<h2 class="text-xl font-bold text-gray-900 mb-2">Want to contribute?</h2>
 		<p class="text-gray-600 mb-5 text-sm max-w-md mx-auto leading-relaxed">Whether you want to add a business to the directory, volunteer to help newcomers, share local knowledge, or just say hello — we would love to hear from you.</p>
-		<a href="/contact" class="inline-block bg-green-700 hover:bg-green-800 text-white px-7 py-3 rounded-xl font-bold transition-colors">
+		<a href="/{page.params.lang}/contact" class="inline-block bg-green-700 hover:bg-green-800 text-white px-7 py-3 rounded-xl font-bold transition-colors">
 			<i class="fa-solid fa-paper-plane mr-2"></i>Get in Touch
 		</a>
 	</div>

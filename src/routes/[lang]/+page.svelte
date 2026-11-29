@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { page } from '$app/state';
 	import { intersect } from '$lib/actions/intersect';
 
 	const cities = ['Olathe', 'Overland Park', 'Gardner', 'Lawrence', 'Kansas City MO', 'Lenexa', 'Shawnee', "Lee's Summit", 'Independence'];
@@ -58,10 +59,10 @@
 			<span class="font-arabic">مرحبا بكم</span> · Bienvenue · Ansuf Yiswen
 		</p>
 		<div class="flex flex-wrap justify-center gap-3 mb-10">
-			<a href="/settle" class="bg-white text-green-800 px-7 py-3 rounded-xl font-bold hover:bg-green-50 transition-colors shadow-lg">
+			<a href="/{page.params.lang}/settle" class="bg-white text-green-800 px-7 py-3 rounded-xl font-bold hover:bg-green-50 transition-colors shadow-lg">
 				<i class="fa-solid fa-plane-arrival mr-2"></i>I Just Arrived
 			</a>
-			<a href="/community" class="bg-amber-500 hover:bg-amber-400 text-white px-7 py-3 rounded-xl font-bold transition-colors shadow-lg">
+			<a href="/{page.params.lang}/community" class="bg-amber-500 hover:bg-amber-400 text-white px-7 py-3 rounded-xl font-bold transition-colors shadow-lg">
 				<i class="fa-solid fa-handshake mr-2"></i>Join the Community
 			</a>
 		</div>
@@ -91,7 +92,7 @@
 			{ label: "Lee's Summit", slug: 'lees-summit' },
 			{ label: 'Independence', slug: 'independence' },
 		] as city}
-			<a href="/{city.slug}" class="text-green-300 hover:text-white text-xs font-medium transition-colors">
+			<a href="/{page.params.lang}/{city.slug}" class="text-green-300 hover:text-white text-xs font-medium transition-colors">
 				<i class="fa-solid fa-location-dot text-green-500 mr-1"></i>{city.label}
 			</a>
 		{/each}
@@ -104,7 +105,7 @@
 	<p class="text-gray-500 text-center mb-10 max-w-lg mx-auto text-sm">Built by and for the Algerian community in KC. Free, always.</p>
 	<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
 		{#each sections as s, i}
-			<a href={s.href} use:intersect={i * 70} class="group bg-white rounded-2xl border border-gray-100 p-6 hover:shadow-lg hover:border-green-200 transition-all duration-200">
+			<a href="/{page.params.lang}{s.href}" use:intersect={i * 70} class="group bg-white rounded-2xl border border-gray-100 p-6 hover:shadow-lg hover:border-green-200 transition-all duration-200">
 				<div class="text-4xl mb-4 leading-none">{s.emoji}</div>
 				<h2 class="text-lg font-bold text-gray-900 mb-2 group-hover:text-green-700 transition-colors">{s.title}</h2>
 				<p class="text-gray-500 text-sm leading-relaxed mb-4">{s.desc}</p>
@@ -126,7 +127,7 @@
 		<p class="text-gray-600 mb-6 max-w-xl mx-auto leading-relaxed">
 			We connect newcomers with community members who have been here longer — someone who speaks your language, knows the area, and has been through it all before.
 		</p>
-		<a href="/settle#help" class="inline-block bg-green-700 hover:bg-green-800 text-white px-8 py-3.5 rounded-xl font-bold transition-colors shadow-md">
+		<a href="/{page.params.lang}/settle#help" class="inline-block bg-green-700 hover:bg-green-800 text-white px-8 py-3.5 rounded-xl font-bold transition-colors shadow-md">
 			<i class="fa-solid fa-person-walking-arrow-right mr-2"></i>Get Personal Help
 		</a>
 	</div>
@@ -143,7 +144,7 @@
 			<p class="text-gray-600 leading-relaxed mb-4">
 				This site is what we wish we had when we first arrived. A practical guide, a directory of people who speak your language, and a community that actually knows the KC area.
 			</p>
-			<a href="/about" class="text-green-600 font-semibold hover:underline text-sm">
+			<a href="/{page.params.lang}/about" class="text-green-600 font-semibold hover:underline text-sm">
 				Read our story <i class="fa-solid fa-arrow-right text-xs ml-1"></i>
 			</a>
 		</div>

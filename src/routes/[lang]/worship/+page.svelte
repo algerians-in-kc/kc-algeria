@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { page } from '$app/state';
 	import PageHeader from '$lib/components/PageHeader.svelte';
 </script>
 
@@ -68,7 +69,7 @@
 			</div>
 
 			<p class="text-sm text-gray-400 italic pl-2">
-				Know of another mosque? <a href="/contact" class="text-green-600 hover:underline font-medium">Send us the details</a> and we'll add it.
+				Know of another mosque? <a href="/{page.params.lang}/contact" class="text-green-600 hover:underline font-medium">Send us the details</a> and we'll add it.
 			</p>
 		</div>
 	</div>
@@ -121,7 +122,7 @@
 			</div>
 
 			<p class="text-sm text-gray-400 italic pl-2">
-				Know of a church that welcomes Algerians? <a href="/contact" class="text-green-600 hover:underline font-medium">Let us know</a>.
+				Know of a church that welcomes Algerians? <a href="/{page.params.lang}/contact" class="text-green-600 hover:underline font-medium">Let us know</a>.
 			</p>
 		</div>
 	</div>

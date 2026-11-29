@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { page } from '$app/state';
 	import PageHeader from '$lib/components/PageHeader.svelte';
 
 	let lang = $state<'en' | 'fr'>('en');
@@ -225,7 +226,7 @@
 
 <!-- Scam-awareness callout — this page (SSN, bank, housing) is prime scam territory -->
 <div class="max-w-4xl mx-auto px-4 pt-4">
-	<a href="/safety" class="flex items-start gap-3 bg-amber-50 border border-amber-200 rounded-xl p-4 hover:bg-amber-100 transition-colors">
+	<a href="/{page.params.lang}/safety" class="flex items-start gap-3 bg-amber-50 border border-amber-200 rounded-xl p-4 hover:bg-amber-100 transition-colors">
 		<i class="fa-solid fa-shield-halved text-amber-600 text-lg mt-0.5 shrink-0"></i>
 		<div class="flex-1">
 			<p class="text-sm font-semibold text-amber-900">{lang === 'en' ? 'Watch out for scams' : 'Attention aux arnaques'}</p>
@@ -297,7 +298,7 @@
 		</div>
 		<h2 class="text-xl font-bold text-gray-900 mb-2">{t.helpTitle}</h2>
 		<p class="text-gray-600 mb-5 max-w-md mx-auto text-sm leading-relaxed">{t.helpDesc}</p>
-		<a href="/newcomer" class="inline-block bg-green-700 hover:bg-green-800 text-white px-7 py-3 rounded-xl font-bold transition-colors">
+		<a href="/{page.params.lang}/newcomer" class="inline-block bg-green-700 hover:bg-green-800 text-white px-7 py-3 rounded-xl font-bold transition-colors">
 			<i class="fa-solid fa-handshake mr-2"></i>{t.helpCta}
 		</a>
 	</div>

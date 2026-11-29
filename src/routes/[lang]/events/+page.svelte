@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { page } from '$app/state';
 	import PageHeader from '$lib/components/PageHeader.svelte';
 </script>
 
@@ -23,7 +24,7 @@
 				<p class="text-amber-700 text-sm">Get it listed here for free — reach the entire KC Algerian community.</p>
 			</div>
 		</div>
-		<a href="/contact?subject=event" class="shrink-0 bg-amber-500 hover:bg-amber-600 text-white px-5 py-2.5 rounded-xl text-sm font-bold transition-colors whitespace-nowrap">
+		<a href="/{page.params.lang}/contact?subject=event" class="shrink-0 bg-amber-500 hover:bg-amber-600 text-white px-5 py-2.5 rounded-xl text-sm font-bold transition-colors whitespace-nowrap">
 			Submit an Event
 		</a>
 	</div>
@@ -44,7 +45,7 @@
 						<span class="text-xs bg-green-100 text-green-700 px-2 py-0.5 rounded-full font-medium shrink-0">Annual · July 5</span>
 					</div>
 					<p class="text-sm text-gray-500 mt-1.5 leading-relaxed">Annual community celebration of Algeria's independence. Food, music, and togetherness. Details announced closer to the date — join our WhatsApp group to be notified.</p>
-					<a href="/community" class="inline-flex items-center gap-1 mt-3 text-xs text-green-600 font-semibold hover:underline">
+					<a href="/{page.params.lang}/community" class="inline-flex items-center gap-1 mt-3 text-xs text-green-600 font-semibold hover:underline">
 						<i class="fa-brands fa-whatsapp"></i> Join WhatsApp to get notified
 					</a>
 				</div>
@@ -79,7 +80,7 @@
 						<span class="text-xs bg-sky-100 text-sky-700 px-2 py-0.5 rounded-full font-medium shrink-0">Recurring</span>
 					</div>
 					<p class="text-sm text-gray-500 mt-1.5 leading-relaxed">Informal meetups specifically for new arrivals — a chance to meet people, ask questions, and get oriented in KC. Organized by community volunteers.</p>
-					<a href="/newcomer" class="inline-flex items-center gap-1 mt-3 text-xs text-sky-600 font-semibold hover:underline">
+					<a href="/{page.params.lang}/newcomer" class="inline-flex items-center gap-1 mt-3 text-xs text-sky-600 font-semibold hover:underline">
 						<i class="fa-solid fa-user-plus"></i> Get notified about the next one
 					</a>
 				</div>
@@ -91,7 +92,7 @@
 		<i class="fa-solid fa-bell text-green-600 text-2xl mb-3 block"></i>
 		<h2 class="text-lg font-bold text-gray-900 mb-2">Never miss an event</h2>
 		<p class="text-gray-600 text-sm mb-4">The best way to stay updated is to join your city's WhatsApp group. Events are announced there first.</p>
-		<a href="/community" class="inline-block bg-green-700 hover:bg-green-800 text-white px-6 py-3 rounded-xl font-bold transition-colors">
+		<a href="/{page.params.lang}/community" class="inline-block bg-green-700 hover:bg-green-800 text-white px-6 py-3 rounded-xl font-bold transition-colors">
 			<i class="fa-brands fa-whatsapp mr-2"></i>Join Your City Group
 		</a>
 	</div>

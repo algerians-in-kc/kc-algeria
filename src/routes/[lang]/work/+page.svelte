@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { page } from '$app/state';
 	import PageHeader from '$lib/components/PageHeader.svelte';
 </script>
 
@@ -134,7 +135,7 @@
 		<div class="text-3xl mb-3">💼</div>
 		<h2 class="text-xl font-bold text-gray-900 mb-2">Community job board coming soon</h2>
 		<p class="text-gray-600 mb-4 text-sm">Are you an Algerian professional hiring, or looking for a job in KC? Get connected through the community.</p>
-		<a href="/community" class="inline-block bg-amber-500 hover:bg-amber-600 text-white px-6 py-3 rounded-xl font-bold transition-colors">
+		<a href="/{page.params.lang}/community" class="inline-block bg-amber-500 hover:bg-amber-600 text-white px-6 py-3 rounded-xl font-bold transition-colors">
 			<i class="fa-solid fa-handshake mr-2"></i>Connect with the Community
 		</a>
 	</div>

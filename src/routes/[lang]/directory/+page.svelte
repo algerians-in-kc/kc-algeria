@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { page } from '$app/state';
 	import PageHeader from '$lib/components/PageHeader.svelte';
 	import { businesses, categoryMeta, type BusinessCategory } from '$lib/data/businesses';
 
@@ -85,7 +86,7 @@
 				<p class="text-amber-700 text-sm">Get listed for free — reach thousands of Algerians in the metro.</p>
 			</div>
 		</div>
-		<a href="/contact?subject=directory" class="shrink-0 bg-amber-500 hover:bg-amber-600 text-white px-5 py-2.5 rounded-xl text-sm font-bold transition-colors whitespace-nowrap shadow-sm">
+		<a href="/{page.params.lang}/contact?subject=directory" class="shrink-0 bg-amber-500 hover:bg-amber-600 text-white px-5 py-2.5 rounded-xl text-sm font-bold transition-colors whitespace-nowrap shadow-sm">
 			<i class="fa-solid fa-plus mr-1.5"></i>Add Your Business
 		</a>
 	</div>
@@ -176,7 +177,7 @@
 	<!-- Coming soon categories -->
 	<div class="border-t border-gray-100 pt-10">
 		<h2 class="text-lg font-bold text-gray-900 mb-1">More categories coming soon</h2>
-		<p class="text-sm text-gray-500 mb-6">Know an Algerian professional in these fields? <a href="/contact?subject=directory" class="text-green-600 hover:underline font-medium">Send us their info.</a></p>
+		<p class="text-sm text-gray-500 mb-6">Know an Algerian professional in these fields? <a href="/{page.params.lang}/contact?subject=directory" class="text-green-600 hover:underline font-medium">Send us their info.</a></p>
 		<div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
 			{#each comingSoon as cat}
 				<div class="bg-white rounded-xl border border-gray-100 p-4">

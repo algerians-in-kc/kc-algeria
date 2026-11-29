@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { page } from '$app/state';
 	import { SAFETY_LANGS, chrome, guidelines, newcomerScams, type SafetyLang } from '$lib/data/safety';
 
 	let lang = $state<SafetyLang>('en');
@@ -18,7 +19,7 @@
 <!-- Hero (translatable, RTL-aware) -->
 <section class="bg-gradient-to-br from-green-700 to-green-900 text-white py-12 px-4" dir={t.dir}>
 	<div class="max-w-4xl mx-auto">
-		<a href="/" class="text-green-200 hover:text-white text-sm mb-5 inline-flex items-center gap-1.5 transition-colors group">
+		<a href="/{page.params.lang}" class="text-green-200 hover:text-white text-sm mb-5 inline-flex items-center gap-1.5 transition-colors group">
 			<i class="fa-solid {isRtl ? 'fa-arrow-right' : 'fa-arrow-left'} text-xs"></i>
 			{t.back}
 		</a>
@@ -103,7 +104,7 @@
 		</div>
 
 		<!-- Cross-link to Know Your Rights -->
-		<a href="/rights" class="flex items-center gap-4 bg-white border border-gray-200 rounded-2xl p-5 hover:border-green-300 hover:shadow-sm transition-all">
+		<a href="/{page.params.lang}/rights" class="flex items-center gap-4 bg-white border border-gray-200 rounded-2xl p-5 hover:border-green-300 hover:shadow-sm transition-all">
 			<span class="text-3xl shrink-0">⚖️</span>
 			<div class="flex-1">
 				<p class="font-bold text-gray-900">{lang === 'fr' ? 'À lire aussi : Connaissez vos droits' : 'Also read: Know Your Rights'}</p>
@@ -119,7 +120,7 @@
 			</div>
 			<h2 class="text-xl font-bold text-gray-900 mb-2">{t.ctaTitle}</h2>
 			<p class="text-gray-600 mb-5 max-w-md mx-auto text-sm leading-relaxed">{t.ctaText}</p>
-			<a href="/newcomer" class="inline-block bg-green-700 hover:bg-green-800 text-white px-7 py-3 rounded-xl font-bold transition-colors">
+			<a href="/{page.params.lang}/newcomer" class="inline-block bg-green-700 hover:bg-green-800 text-white px-7 py-3 rounded-xl font-bold transition-colors">
 				<i class="fa-solid fa-handshake {isRtl ? 'ms-2' : 'me-2'}"></i>{t.ctaButton}
 			</a>
 		</section>
