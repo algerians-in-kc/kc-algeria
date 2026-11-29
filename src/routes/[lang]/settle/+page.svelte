@@ -2,7 +2,12 @@
 	import { page } from '$app/state';
 	import PageHeader from '$lib/components/PageHeader.svelte';
 
-	let lang = $state<'en' | 'fr'>('en');
+	// This page's EN/FR content follows the global site locale (the header
+	// language switcher) instead of a separate toggle. Arabic falls back to
+	// English and Kabyle to French until these steps are translated.
+	let lang: 'en' | 'fr' = $derived(
+		page.params.lang === 'fr' || page.params.lang === 'kab' ? 'fr' : 'en'
+	);
 
 	type Step = {
 		title: string;
@@ -205,24 +210,6 @@
 	subtitle="Your step-by-step guide for the first weeks in Kansas City."
 	tags={["SSN", "Driver's License", "Bank Account", "Housing", "Health Insurance", "Schools"]}
 />
-
-<!-- Language toggle -->
-<div class="max-w-4xl mx-auto px-4 pt-6 flex justify-end">
-	<div class="inline-flex items-center bg-gray-100 rounded-xl p-1 gap-0.5" role="group" aria-label="Language selector">
-		<button
-			onclick={() => (lang = 'en')}
-			class="px-4 py-1.5 rounded-lg text-sm font-semibold transition-all {lang === 'en' ? 'bg-white shadow text-gray-900' : 'text-gray-500 hover:text-gray-700'}"
-		>
-			🇺🇸 English
-		</button>
-		<button
-			onclick={() => (lang = 'fr')}
-			class="px-4 py-1.5 rounded-lg text-sm font-semibold transition-all {lang === 'fr' ? 'bg-white shadow text-gray-900' : 'text-gray-500 hover:text-gray-700'}"
-		>
-			🇫🇷 Français
-		</button>
-	</div>
-</div>
 
 <!-- Scam-awareness callout — this page (SSN, bank, housing) is prime scam territory -->
 <div class="max-w-4xl mx-auto px-4 pt-4">
