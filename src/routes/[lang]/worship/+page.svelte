@@ -34,6 +34,9 @@
 							<i class="fa-solid fa-location-dot text-green-600"></i> Olathe, KS
 						</p>
 						<p class="text-sm text-gray-600 mt-2">Arabic-speaking community · Friday Jumu'ah · Community events and classes</p>
+					<a href="https://www.google.com/maps/search/?api=1&query=Islamic%20Society%20of%20Johnson%20County%20Olathe%20KS" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 mt-2 text-sm text-green-600 font-medium hover:underline">
+						<i class="fa-solid fa-diamond-turn-right text-xs"></i> Directions
+					</a>
 					</div>
 				</div>
 			</div>
@@ -45,6 +48,9 @@
 						<i class="fa-solid fa-location-dot text-green-600"></i> Kansas City, MO
 					</p>
 					<p class="text-sm text-gray-600 mt-2">One of the largest mosques in the KC metro · Daily prayers · Youth programs</p>
+					<a href="https://www.google.com/maps/search/?api=1&query=Islamic%20Society%20of%20Greater%20Kansas%20City%20MO" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 mt-2 text-sm text-green-600 font-medium hover:underline">
+						<i class="fa-solid fa-diamond-turn-right text-xs"></i> Directions
+					</a>
 				</div>
 			</div>
 
@@ -55,6 +61,9 @@
 						<i class="fa-solid fa-location-dot text-green-600"></i> Overland Park, KS
 					</p>
 					<p class="text-sm text-gray-600 mt-2">Active North African community · Arabic and English · Weekend school for children</p>
+					<a href="https://www.google.com/maps/search/?api=1&query=Masjid%20Al-Noor%20Overland%20Park%20KS" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 mt-2 text-sm text-green-600 font-medium hover:underline">
+						<i class="fa-solid fa-diamond-turn-right text-xs"></i> Directions
+					</a>
 				</div>
 			</div>
 
@@ -71,32 +80,33 @@
 			Churches
 		</h2>
 		<div class="space-y-4">
-			<div class="bg-white rounded-2xl border border-green-100 shadow-sm p-5 hover:shadow-md transition-shadow">
-				<div class="flex items-start gap-3">
-					<div class="shrink-0 w-10 h-10 bg-green-600 rounded-lg flex items-center justify-center">
-						<i class="fa-solid fa-dove text-white text-lg"></i>
-					</div>
-					<div>
-						<div class="flex items-center gap-2 flex-wrap">
-							<h3 class="font-bold text-gray-900">Arabic-Speaking Christian Fellowship — KC</h3>
-							<span class="text-xs bg-green-100 text-green-700 px-2 py-0.5 rounded-full font-medium">Algerian community</span>
-						</div>
-						<p class="text-sm text-gray-600 mt-2 leading-relaxed">
-							A warm, welcoming fellowship for Arabic-speaking Christians in KC. Services and gatherings in Arabic. Many members are from Algeria and North Africa. A place where faith, culture, and language come together.
-						</p>
-						<a href="/contact" class="inline-flex items-center gap-1.5 mt-3 text-sm text-green-700 font-semibold hover:underline">
-							<i class="fa-solid fa-envelope text-xs"></i> Get connected
-						</a>
-					</div>
+			<div class="bg-white rounded-2xl border border-gray-100 p-5 hover:shadow-md transition-shadow">
+				<div class="flex items-center gap-2 flex-wrap">
+					<h3 class="font-bold text-gray-900">The House of the LORD</h3>
+					<span class="text-xs bg-green-100 text-green-700 px-2 py-0.5 rounded-full font-medium">Algerian Christian community</span>
+				</div>
+				<p class="text-sm text-gray-600 mt-2 leading-relaxed">
+					An Algerian Christian community in Kansas City, worshipping in Kabyle (Berber), Arabic, and French. Rooted in North African heritage and open to everyone — a place where faith meets your mother tongue, and where newcomers are welcomed like family.
+				</p>
+				<div class="mt-3 space-y-1.5 text-sm text-gray-600">
+					<p class="flex items-center gap-2">
+						<i class="fa-regular fa-clock text-green-600 w-4"></i>
+						Gathers <strong class="font-semibold text-gray-800">Sundays at 10:30 am</strong>
+					</p>
+					<a href="https://www.google.com/maps/search/?api=1&query=514%20S%20Kansas%20Ave%2C%20Olathe%2C%20KS%2066061" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 mt-2 text-sm text-green-600 font-medium hover:underline">
+						<i class="fa-solid fa-diamond-turn-right text-xs"></i> Directions
+					</a>
 				</div>
 			</div>
-
-			<div class="bg-white rounded-2xl border border-gray-100 p-5 hover:shadow-md transition-shadow">
+<div class="bg-white rounded-2xl border border-gray-100 p-5 hover:shadow-md transition-shadow">
 				<h3 class="font-bold text-gray-900">Olathe Bible Church</h3>
 				<p class="text-sm text-gray-500 mt-1 flex items-center gap-1.5">
 					<i class="fa-solid fa-location-dot text-sky-500"></i> Olathe, KS
 				</p>
 				<p class="text-sm text-gray-600 mt-2">Welcoming to international families · English services · Active newcomer support and community programs</p>
+					<a href="https://www.google.com/maps/search/?api=1&query=Olathe%20Bible%20Church%20Olathe%20KS" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 mt-2 text-sm text-green-600 font-medium hover:underline">
+						<i class="fa-solid fa-diamond-turn-right text-xs"></i> Directions
+					</a>
 			</div>
 
 			<div class="bg-white rounded-2xl border border-gray-100 p-5 hover:shadow-md transition-shadow">
@@ -105,29 +115,15 @@
 					<i class="fa-solid fa-location-dot text-sky-500"></i> Prairie Village, KS
 				</p>
 				<p class="text-sm text-gray-600 mt-2">Large international community · Newcomer support programs · English services with translation resources</p>
+					<a href="https://www.google.com/maps/search/?api=1&query=Village%20Presbyterian%20Church%20Prairie%20Village%20KS" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 mt-2 text-sm text-green-600 font-medium hover:underline">
+						<i class="fa-solid fa-diamond-turn-right text-xs"></i> Directions
+					</a>
 			</div>
 
 			<p class="text-sm text-gray-400 italic pl-2">
 				Know of a church that welcomes Algerians? <a href="/contact" class="text-green-600 hover:underline font-medium">Let us know</a>.
 			</p>
 		</div>
-	</div>
-
-	<!-- Open, loving invitation -->
-	<div class="bg-gradient-to-br from-green-50 to-sky-50 rounded-2xl border border-green-100 p-8 text-center">
-		<div class="w-14 h-14 bg-white rounded-full flex items-center justify-center mx-auto mb-4 shadow-sm">
-			<i class="fa-solid fa-dove text-green-600 text-2xl"></i>
-		</div>
-		<h2 class="text-xl font-bold text-gray-900 mb-3">Searching for something more?</h2>
-		<p class="text-gray-600 mb-2 max-w-lg mx-auto leading-relaxed">
-			Whether you are exploring faith for the first time, returning after a long time away, or simply looking for a community that feels like home — we would love to connect you with someone.
-		</p>
-		<p class="text-gray-500 text-sm mb-6 max-w-md mx-auto">
-			Someone who speaks your language, understands your background, and will walk with you — no pressure, no agenda.
-		</p>
-		<a href="/contact?subject=faith" class="inline-block bg-green-700 hover:bg-green-800 text-white px-8 py-3 rounded-xl font-bold transition-colors shadow-md">
-			<i class="fa-solid fa-comments mr-2"></i>Talk to Someone
-		</a>
 	</div>
 
 </div>
