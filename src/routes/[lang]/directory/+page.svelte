@@ -66,7 +66,7 @@
 <svelte:head>
 	<title>Community Directory — Algerians in KC</title>
 	<meta name="description" content="Algerian businesses and Arabic/French-speaking professionals in Kansas City — restaurants, groceries, beauty, HVAC, and more." />
-	<link rel="canonical" href="https://algeriansinKC.com/directory" />
+	<link rel="canonical" href="https://algeriansinkc.org/directory" />
 	{@html `<script type="application/ld+json">${directoryJsonLd}</script>`}
 </svelte:head>
 

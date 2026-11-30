@@ -43,12 +43,12 @@
 
 		<div>
 			<h2 class="text-base font-bold text-gray-900 mb-2">Your rights</h2>
-			<p>You can request deletion of any personal information we hold about you at any time by emailing <a href="mailto:contact@algeriansinKC.com" class="text-green-600 hover:underline">contact@algeriansinKC.com</a>.</p>
+			<p>You can request deletion of any personal information we hold about you at any time by emailing <a href="mailto:contact@algeriansinkc.org" class="text-green-600 hover:underline">contact@algeriansinkc.org</a>.</p>
 		</div>
 
 		<div>
 			<h2 class="text-base font-bold text-gray-900 mb-2">Contact</h2>
-			<p>Questions about this policy? Email us at <a href="mailto:contact@algeriansinKC.com" class="text-green-600 hover:underline">contact@algeriansinKC.com</a>.</p>
+			<p>Questions about this policy? Email us at <a href="mailto:contact@algeriansinkc.org" class="text-green-600 hover:underline">contact@algeriansinkc.org</a>.</p>
 		</div>
 
 	</div>

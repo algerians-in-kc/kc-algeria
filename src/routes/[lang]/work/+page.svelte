@@ -6,7 +6,7 @@
 <svelte:head>
 	<title>Find Work — Algerians in KC</title>
 	<meta name="description" content="Navigate the US job market as an Algerian professional in Kansas City — resume tips, degree recognition, top employers, and networking." />
-	<link rel="canonical" href="https://algeriansinKC.com/work" />
+	<link rel="canonical" href="https://algeriansinkc.org/work" />
 </svelte:head>
 
 <PageHeader

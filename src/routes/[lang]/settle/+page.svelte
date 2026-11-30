@@ -202,7 +202,7 @@
 <svelte:head>
 	<title>Settle In — Algerians in KC</title>
 	<meta name="description" content="Your complete guide to settling in Kansas City — SSN, driver's license, bank account, housing, health insurance, and schools." />
-	<link rel="canonical" href="https://algeriansinKC.com/settle" />
+	<link rel="canonical" href="https://algeriansinkc.org/settle" />
 </svelte:head>
 
 <PageHeader

@@ -28,7 +28,7 @@
 				<p class="text-sm text-gray-500">Bienvenue</p>
 				<p class="text-sm text-gray-500">Ansuf Yiswen</p>
 				<div class="flex gap-3 mt-4">
-					<a href="mailto:contact@algeriansinKC.com" class="text-gray-500 hover:text-white transition-colors" aria-label={m.footer.email}>
+					<a href="mailto:contact@algeriansinkc.org" class="text-gray-500 hover:text-white transition-colors" aria-label={m.footer.email}>
 						<i class="fa-solid fa-envelope text-lg"></i>
 					</a>
 				</div>

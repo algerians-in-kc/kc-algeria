@@ -6,7 +6,7 @@
 <svelte:head>
 	<title>About — Algerians in KC</title>
 	<meta name="description" content="The story behind Algerians in KC — why we built it, who it's for, and how you can get involved." />
-	<link rel="canonical" href="https://algeriansinKC.com/about" />
+	<link rel="canonical" href="https://algeriansinkc.org/about" />
 </svelte:head>
 
 <PageHeader

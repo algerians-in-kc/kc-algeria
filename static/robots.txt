@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://algeriansinKC.com/sitemap.xml
+Sitemap: https://algeriansinkc.org/sitemap.xml

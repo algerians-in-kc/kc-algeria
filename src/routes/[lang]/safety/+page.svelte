@@ -13,7 +13,7 @@
 		name="description"
 		content="Protect yourself from scams that target newcomers in Kansas City — bank, government, immigration, job, and rental scams — in English, French, and Arabic."
 	/>
-	<link rel="canonical" href="https://algeriansinKC.com/safety" />
+	<link rel="canonical" href="https://algeriansinkc.org/safety" />
 </svelte:head>
 
 <!-- Hero (translatable, RTL-aware) -->

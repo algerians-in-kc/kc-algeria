@@ -40,7 +40,7 @@
 			if (!res.ok) { errorMsg = data.error ?? 'Something went wrong. Please try again.'; return; }
 			sent = true;
 		} catch {
-			errorMsg = 'Network error. Please email contact@algeriansinKC.com directly.';
+			errorMsg = 'Network error. Please email contact@algeriansinkc.org directly.';
 		} finally {
 			sending = false;
 			turnstile?.reset();
@@ -53,7 +53,7 @@
 <svelte:head>
 	<title>Contact — Algerians in KC</title>
 	<meta name="description" content="Get in touch with Algerians in KC — we respond in Arabic, French, or English within 48 hours." />
-	<link rel="canonical" href="https://algeriansinKC.com/contact" />
+	<link rel="canonical" href="https://algeriansinkc.org/contact" />
 </svelte:head>
 
 <PageHeader title="Contact Us" subtitle="We respond in Arabic, French, or English." />
@@ -64,13 +64,13 @@
 		<div class="space-y-5">
 			<div>
 				<h2 class="font-bold text-gray-900 mb-3">Reach us</h2>
-				<a href="mailto:contact@algeriansinKC.com" class="flex items-start gap-3 text-sm text-gray-600 hover:text-green-600 transition-colors group">
+				<a href="mailto:contact@algeriansinkc.org" class="flex items-start gap-3 text-sm text-gray-600 hover:text-green-600 transition-colors group">
 					<div class="w-9 h-9 bg-green-100 rounded-lg flex items-center justify-center shrink-0 group-hover:bg-green-200 transition-colors mt-0.5">
 						<i class="fa-solid fa-envelope text-green-600"></i>
 					</div>
 					<div>
 						<div class="font-semibold text-gray-800">Email</div>
-						<div class="text-xs text-gray-500 mt-0.5">contact@algeriansinKC.com</div>
+						<div class="text-xs text-gray-500 mt-0.5">contact@algeriansinkc.org</div>
 					</div>
 				</a>
 			</div>

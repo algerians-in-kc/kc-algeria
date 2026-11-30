@@ -6,7 +6,7 @@
 <svelte:head>
 	<title>Places of Worship — Algerians in KC</title>
 	<meta name="description" content="Mosques, churches, and faith communities welcoming Algerians in Kansas City — a directory for the whole community." />
-	<link rel="canonical" href="https://algeriansinKC.com/worship" />
+	<link rel="canonical" href="https://algeriansinkc.org/worship" />
 </svelte:head>
 
 <PageHeader

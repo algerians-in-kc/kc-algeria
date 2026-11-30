@@ -70,7 +70,7 @@
 			}
 			sent = true;
 		} catch {
-			errorMsg = 'Network error. Please try again or email contact@algeriansinKC.com.';
+			errorMsg = 'Network error. Please try again or email contact@algeriansinkc.org.';
 		} finally {
 			sending = false;
 			turnstile?.reset();
@@ -84,7 +84,7 @@
 		name="description"
 		content="Volunteer to help Algerian newcomers settle in Kansas City. Airport pickups, paperwork, translation, orientation, and more — in Tamazight, French, Arabic, or English."
 	/>
-	<link rel="canonical" href="https://algeriansinKC.com/volunteer" />
+	<link rel="canonical" href="https://algeriansinkc.org/volunteer" />
 </svelte:head>
 
 <PageHeader

@@ -66,7 +66,7 @@
 			}
 			sent = true;
 		} catch {
-			errorMsg = 'Network error. Please try again or email contact@algeriansinKC.com.';
+			errorMsg = 'Network error. Please try again or email contact@algeriansinkc.org.';
 		} finally {
 			sending = false;
 			turnstile?.reset();
@@ -80,7 +80,7 @@
 		name="description"
 		content="Just arrived in Kansas City? Request help from a vetted Algerian volunteer who speaks your language — with paperwork, housing, jobs, orientation, and more."
 	/>
-	<link rel="canonical" href="https://algeriansinKC.com/newcomer" />
+	<link rel="canonical" href="https://algeriansinkc.org/newcomer" />
 </svelte:head>
 
 <PageHeader

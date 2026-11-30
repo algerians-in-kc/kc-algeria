@@ -16,10 +16,10 @@
 <svelte:head>
 	<title>{city.name}, {city.state} — Algerians in KC</title>
 	<meta name="description" content="Guide for Algerians living in or moving to {city.name}, {stateLabel} — neighborhoods, mosques, schools, housing, and community connections." />
-	<link rel="canonical" href="https://algeriansinKC.com/{slug}" />
+	<link rel="canonical" href="https://algeriansinkc.org/{slug}" />
 	<meta property="og:title" content="{city.name} — Algerian Community Guide" />
 	<meta property="og:description" content="{city.tagline}. A guide for Algerians in {city.name}, {stateLabel}." />
-	<meta property="og:url" content="https://algeriansinKC.com/{slug}" />
+	<meta property="og:url" content="https://algeriansinkc.org/{slug}" />
 </svelte:head>
 
 <!-- Hero -->

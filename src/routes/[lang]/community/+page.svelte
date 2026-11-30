@@ -6,7 +6,7 @@
 <svelte:head>
 	<title>Connect — Algerians in KC</title>
 	<meta name="description" content="Connect with the Algerian community in Kansas City — WhatsApp groups by city, newcomer volunteer network, classifieds, and more." />
-	<link rel="canonical" href="https://algeriansinKC.com/community" />
+	<link rel="canonical" href="https://algeriansinkc.org/community" />
 </svelte:head>
 
 <PageHeader

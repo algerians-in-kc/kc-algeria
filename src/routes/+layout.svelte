@@ -49,11 +49,11 @@
 	<meta name="apple-mobile-web-app-status-bar-style" content="default" />
 	<meta property="og:site_name" content="Algerians in KC" />
 	<meta property="og:type" content="website" />
-	<meta property="og:image" content="https://algeriansinKC.com/og-image.png" />
+	<meta property="og:image" content="https://algeriansinkc.org/og-image.png" />
 	<meta property="og:image:width" content="1200" />
 	<meta property="og:image:height" content="630" />
 	<meta name="twitter:card" content="summary_large_image" />
-	<meta name="twitter:image" content="https://algeriansinKC.com/og-image.png" />
+	<meta name="twitter:image" content="https://algeriansinkc.org/og-image.png" />
 </svelte:head>
 
 <!-- Skip navigation for screen readers / keyboard users -->

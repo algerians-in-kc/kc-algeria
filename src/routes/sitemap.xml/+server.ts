@@ -2,7 +2,7 @@ import { cityOrder } from '$lib/data/cities';
 import { LOCALE_CODES } from '$lib/i18n/index';
 import type { RequestHandler } from './$types';
 
-const BASE = 'https://algeriansinKC.com';
+const BASE = 'https://algeriansinkc.org';
 
 const staticPages = [
 	{ path: '', changefreq: 'weekly', priority: '1.0' },

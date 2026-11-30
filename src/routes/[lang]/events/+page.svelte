@@ -6,7 +6,7 @@
 <svelte:head>
 	<title>Events — Algerians in KC</title>
 	<meta name="description" content="Community events, cultural gatherings, and celebrations for Algerians in the Kansas City area." />
-	<link rel="canonical" href="https://algeriansinKC.com/events" />
+	<link rel="canonical" href="https://algeriansinkc.org/events" />
 </svelte:head>
 
 <PageHeader

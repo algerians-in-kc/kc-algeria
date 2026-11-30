@@ -26,16 +26,16 @@
 <svelte:head>
 	<title>Algerians in KC — Your Home Away from Home in Kansas City</title>
 	<meta name="description" content="The go-to resource for Algerians living in the Kansas City metro — Olathe, Overland Park, Gardner, Lawrence, and KC Missouri. Settle in, find work, connect with the community." />
-	<link rel="canonical" href="https://algeriansinKC.com" />
+	<link rel="canonical" href="https://algeriansinkc.org" />
 	<meta property="og:title" content="Algerians in KC — Your Home Away from Home" />
 	<meta property="og:description" content="The go-to resource for Algerians living in the Kansas City metro area." />
-	<meta property="og:url" content="https://algeriansinKC.com" />
+	<meta property="og:url" content="https://algeriansinkc.org" />
 	<script type="application/ld+json">{JSON.stringify({
 		"@context": "https://schema.org",
 		"@type": "Organization",
 		"name": "Algerians in KC",
 		"description": "Community resource for Algerians living in the Kansas City metro area",
-		"url": "https://algeriansinKC.com",
+		"url": "https://algeriansinkc.org",
 		"areaServed": "Kansas City Metro Area",
 		"knowsLanguage": ["Arabic", "French", "Berber", "English"]
 	})}</script>

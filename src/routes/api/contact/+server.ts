@@ -127,7 +127,7 @@ export const POST: RequestHandler = async ({ request }) => {
 			'Content-Type': 'application/json'
 		},
 		body: JSON.stringify({
-			from: 'Algerians in KC <noreply@algeriansinKC.com>',
+			from: 'Algerians in KC <noreply@algeriansinkc.org>',
 			to: [contactEmail],
 			reply_to: email,
 			subject: `[AlgeriansInKC] ${emailSubject} — ${name}`,

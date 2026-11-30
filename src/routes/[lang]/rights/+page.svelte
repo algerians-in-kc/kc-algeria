@@ -27,7 +27,7 @@
 		name="description"
 		content="Know your rights in Kansas City as an immigrant — renter rights, worker rights, and what to do if police or immigration stops you. Plus free local legal help."
 	/>
-	<link rel="canonical" href="https://algeriansinKC.com/rights" />
+	<link rel="canonical" href="https://algeriansinkc.org/rights" />
 </svelte:head>
 
 <!-- Hero -->

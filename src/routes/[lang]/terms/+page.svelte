@@ -46,7 +46,7 @@
 
 		<div>
 			<h2 class="text-base font-bold text-gray-900 mb-2">Contact</h2>
-			<p>Questions? Email <a href="mailto:contact@algeriansinKC.com" class="text-green-600 hover:underline">contact@algeriansinKC.com</a>.</p>
+			<p>Questions? Email <a href="mailto:contact@algeriansinkc.org" class="text-green-600 hover:underline">contact@algeriansinkc.org</a>.</p>
 		</div>
 
 	</div>

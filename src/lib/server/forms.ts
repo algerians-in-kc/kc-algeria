@@ -107,7 +107,7 @@ export async function notifyCoordinators(opts: {
 			method: 'POST',
 			headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
 			body: JSON.stringify({
-				from: 'Algerians in KC <noreply@algeriansinKC.com>',
+				from: 'Algerians in KC <noreply@algeriansinkc.org>',
 				to: [to],
 				reply_to: opts.replyTo,
 				subject: opts.subject,
